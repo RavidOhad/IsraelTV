@@ -17,8 +17,16 @@ jobs:
         with:
           gradle-version: "8.14.3"
       - name: Build
-        run: gradle assembleRelease --no-daemon
+        run: |
+          echo "== Files in repository =="
+          find . -not -path './.git*' -type f | sort
+          APP=$(find . -path '*/app/build.gradle.kts' -not -path './.git/*' | head -1)
+          if [ -z "$APP" ]; then echo "app/build.gradle.kts not found"; exit 1; fi
+          ROOT=$(dirname "$(dirname "$APP")")
+          echo "== Building in: $ROOT =="
+          cd "$ROOT"
+          gradle assembleRelease --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: IsraelTV-apk
-          path: app/build/outputs/apk/release/*.apk
+          path: "**/app/build/outputs/apk/release/*.apk"
