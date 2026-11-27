@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ערוצי ישראל</string>
+    <string name="title">ערוצי ישראל – שידור חי</string>
+    <string name="hint">בחרו ערוץ עם החצים ולחצו OK · בזמן צפייה: למעלה/למטה מחליף ערוץ, מספרים קופצים לערוץ</string>
+    <string name="settings">הגדרות</string>
+    <string name="playlist_title">רשימת ערוצים נוספת (M3U)</string>
+    <string name="playlist_msg">אפשר להוסיף קישור לרשימת השמעה M3U (למשל של ערוצים חינמיים). השאירו ריק כדי לבטל.</string>
+    <string name="save">שמירה</string>
+    <string name="cancel">ביטול</string>
+    <string name="loading">טוען…</string>
+    <string name="error_stream">השידור לא זמין כרגע</string>
+    <string name="trying_web">עובר לאתר הרשמי של הערוץ…</string>
+    <string name="retrying">מנסה שוב…</string>
+    <string name="playlist_failed">לא הצלחתי לטעון את הרשימה הנוספת</string>
+</resources>

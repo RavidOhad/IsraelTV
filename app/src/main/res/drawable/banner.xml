@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- באנר 320x180 שמופיע במסך הבית של Android TV -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path android:fillColor="#0B1020" android:pathData="M0,0h320v180h-320z" />
+    <path android:fillColor="#2E6BFF" android:pathData="M0,150h320v30h-320z" />
+    <!-- מסך טלוויזיה -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M110,35h100a8,8 0,0 1,8 8v62a8,8 0,0 1,-8 8h-100a8,8 0,0 1,-8 -8v-62a8,8 0,0 1,8 -8z" />
+    <path android:fillColor="#0B1020" android:pathData="M112,41h96v60h-96z" />
+    <!-- מגן דוד -->
+    <path android:strokeColor="#2E6BFF" android:strokeWidth="4" android:fillColor="#00000000"
+        android:pathData="M160,52 L175,78 L145,78 Z" />
+    <path android:strokeColor="#2E6BFF" android:strokeWidth="4" android:fillColor="#00000000"
+        android:pathData="M160,90 L145,64 L175,64 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M150,113h20v8h-20z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M135,121h50v5h-50z" />
+</vector>
