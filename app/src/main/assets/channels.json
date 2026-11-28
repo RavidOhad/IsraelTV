@@ -1,108 +1,41 @@
 [
-  {
-    "number": 11,
-    "name": "כאן 11",
-    "category": "ציבורי",
-    "color": "#6A2BD9",
-    "stream": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8",
-    "web": "https://www.kan.org.il/live/"
-  },
-  {
-    "number": 12,
-    "name": "קשת 12",
-    "category": "מסחרי",
-    "color": "#E0322F",
-    "stream": "",
-    "web": "https://www.mako.co.il/mako-vod-live-tv/VOD-6540b8dcb64fd31006.htm"
-  },
-  {
-     {
-    "number": 13,
-    "name": "רשת 13",
-    "category": "מסחרי",
-    "color": "#1E88E5",
-    "stream": "",
-    "web": "https://13tv.co.il/live/"
-  
-  },
-  {
-    "number": 14,
-    "name": "עכשיו 14",
-    "category": "מסחרי",
-    "color": "#F2A900",
-    "stream": "https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8",
-    "web": "https://www.c14.co.il/live"
-  },
-  {
-    "number": 23,
-    "name": "כאן חינוכית",
-    "category": "ילדים",
-    "color": "#00A86B",
-    "stream": "",
-    "web": "https://www.kan.org.il/kids/kids-live/"
-  },
-  {
-    "number": 33,
-    "name": "מכאן 33",
-    "category": "ציבורי · ערבית",
-    "color": "#8E24AA",
-    "stream": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8",
-    "web": ""
-  },
-  {
-    "number": 99,
-    "name": "ערוץ הכנסת",
-    "category": "פרלמנט",
-    "color": "#3949AB",
-    "stream": "https://contact.gostreaming.tv/Knesset/myStream/playlist.m3u8",
-    "web": "https://main.knesset.gov.il/pages/broadcast.aspx"
-  },
-  {
-    "number": 9,
-    "name": "ערוץ 9",
-    "category": "רוסית",
-    "color": "#00897B",
-    "stream": "https://contact.gostreaming.tv/Con-11/index.m3u8",
-    "web": ""
-  },
-  {
-    "number": 15,
-    "name": "i24NEWS עברית",
-    "category": "חדשות",
-    "color": "#C62828",
-    "stream": "https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8",
-    "web": ""
-  },
-  {
-    "number": 16,
-    "name": "i24NEWS English",
-    "category": "חדשות · אנגלית",
-    "color": "#AD1457",
-    "stream": "https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8",
-    "web": ""
-  },
-  {
-    "number": 17,
-    "name": "i24NEWS عربي",
-    "category": "חדשות · ערבית",
-    "color": "#6D4C41",
-    "stream": "https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8",
-    "web": ""
-  },
-  {
-    "number": 18,
-    "name": "i24NEWS Français",
-    "category": "חדשות · צרפתית",
-    "color": "#283593",
-    "stream": "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
-    "web": ""
-  },
-  {
-    "number": 97,
-    "name": "הידברות",
-    "category": "יהדות",
-    "color": "#5D4037",
-    "stream": "https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8",
-    "web": ""
-  }
+  {"number": 11, "name": "כאן 11", "category": "ציבורי", "color": "#6A2BD9",
+   "stream": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8",
+   "web": "https://www.kan.org.il/live/"},
+  {"number": 12, "name": "קשת 12", "category": "מסחרי", "color": "#E0322F",
+   "stream": "",
+   "web": "https://www.mako.co.il/mako-vod-live-tv/VOD-6540b8dcb64fd31006.htm"},
+  {"number": 13, "name": "רשת 13", "category": "מסחרי", "color": "#1E88E5",
+   "stream": "",
+   "web": "https://13tv.co.il/live/"},
+  {"number": 14, "name": "עכשיו 14", "category": "מסחרי", "color": "#F2A900",
+   "stream": "https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8",
+   "web": "https://www.c14.co.il/live"},
+  {"number": 23, "name": "כאן חינוכית", "category": "ילדים", "color": "#00A86B",
+   "stream": "",
+   "web": "https://www.kan.org.il/kids/kids-live/"},
+  {"number": 33, "name": "מכאן 33", "category": "ציבורי · ערבית", "color": "#8E24AA",
+   "stream": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8",
+   "web": ""},
+  {"number": 99, "name": "ערוץ הכנסת", "category": "פרלמנט", "color": "#3949AB",
+   "stream": "https://contact.gostreaming.tv/Knesset/myStream/playlist.m3u8",
+   "web": "https://main.knesset.gov.il/pages/broadcast.aspx"},
+  {"number": 9, "name": "ערוץ 9", "category": "רוסית", "color": "#00897B",
+   "stream": "https://contact.gostreaming.tv/Con-11/index.m3u8",
+   "web": ""},
+  {"number": 15, "name": "i24NEWS עברית", "category": "חדשות", "color": "#C62828",
+   "stream": "https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8",
+   "web": ""},
+  {"number": 16, "name": "i24NEWS English", "category": "חדשות · אנגלית", "color": "#AD1457",
+   "stream": "https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8",
+   "web": ""},
+  {"number": 17, "name": "i24NEWS عربي", "category": "חדשות · ערבית", "color": "#6D4C41",
+   "stream": "https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8",
+   "web": ""},
+  {"number": 18, "name": "i24NEWS Français", "category": "חדשות · צרפתית", "color": "#283593",
+   "stream": "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
+   "web": ""},
+  {"number": 97, "name": "הידברות", "category": "יהדות", "color": "#5D4037",
+   "stream": "https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8",
+   "web": ""}
 ]
