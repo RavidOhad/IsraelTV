@@ -16,12 +16,14 @@
     "web": "https://www.mako.co.il/mako-vod-live-tv/VOD-6540b8dcb64fd31006.htm"
   },
   {
+     {
     "number": 13,
     "name": "רשת 13",
     "category": "מסחרי",
     "color": "#1E88E5",
-    "stream": "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8",
+    "stream": "",
     "web": "https://13tv.co.il/live/"
+  
   },
   {
     "number": 14,
